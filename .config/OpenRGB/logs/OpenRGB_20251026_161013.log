@@ -1,0 +1,99 @@
+    OpenRGB v0.9+ (1.0rc2)
+    Commit:  from 
+    Launched: 20251026_161013
+====================================================================================================
+
+0     |Info:    [ProfileManager] Found file: off.orp attempting to validate header
+0     |Info:    [ProfileManager] Valid v5 profile found for off
+0     |Info:    [ProfileManager] Found file: temperature.orp attempting to validate header
+0     |Info:    [ProfileManager] Valid v5 profile found for temperature
+53    |Info:    [ResourceManager] Initializing HID interfaces: Success
+53    |Info:    ------------------------------------------------------
+53    |Info:    |               Start device detection               |
+53    |Info:    ------------------------------------------------------
+66    |Info:    ------------------------------------------------------
+67    |Info:    |             Detecting I2C interfaces               |
+67    |Info:    ------------------------------------------------------
+67    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-3 Device 1002:73BF Subsystem: 1462:3961
+67    |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+67    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-10 Device 0000:0000 Subsystem: 0000:0000
+67    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-1 Device 1002:73BF Subsystem: 1462:3961
+67    |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+67    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-8 Device 0000:0000 Subsystem: 0000:0000
+67    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-6 Device 1002:73BF Subsystem: 1462:3961
+67    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-13 Device 1022:790B Subsystem: 1043:87C0
+67    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-4 Device 1002:73BF Subsystem: 1462:3961
+67    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-11 Device 1022:790B Subsystem: 1043:87C0
+67    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-2 Device 1002:73BF Subsystem: 1462:3961
+67    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-0 Device 0000:0000 Subsystem: 0000:0000
+67    |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+68    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-9 Device 0000:0000 Subsystem: 0000:0000
+68    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-7 Device 1002:73BF Subsystem: 1462:3961
+68    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-5 Device 1002:73BF Subsystem: 1462:3961
+68    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-12 Device 1022:790B Subsystem: 1043:87C0
+68    |Info:    ------------------------------------------------------
+68    |Info:    |               Detecting I2C devices                |
+68    |Info:    ------------------------------------------------------
+324   |Info:    [ENE DRAM] Registering RGB controller
+483   |Info:    [ENE DRAM] Registering RGB controller
+1488  |Info:    ------------------------------------------------------
+1488  |Info:    |            Detecting I2C DIMM modules              |
+1488  |Info:    ------------------------------------------------------
+2345  |Info:    [ResourceManager] Detected occupied slot 3, bus 7, type DDR4
+3691  |Info:    [ResourceManager] Detected occupied slot 4, bus 7, type DDR4
+4821  |Info:    ------------------------------------------------------
+4821  |Info:    |               Detecting I2C PCI devices            |
+4821  |Info:    ------------------------------------------------------
+5088  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5231  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5234  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5502  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5634  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5642  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5910  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5911  |Info:    ------------------------------------------------------
+5911  |Info:    |               Detecting HID devices                |
+5911  |Info:    ------------------------------------------------------
+5984  |Info:    [ASUS ROG STRIX B550-F GAMING (WI-FI)] Registering RGB controller
+8025  |Info:    [G Pro Wireless Gaming Mouse] Registering RGB controller
+8079  |Info:    [Ducky One 2 RGB TKL] Registering RGB controller
+8079  |Info:    ------------------------------------------------------
+8079  |Info:    |            Detecting libusb HID devices            |
+8079  |Info:    ------------------------------------------------------
+8155  |Info:    ------------------------------------------------------
+8155  |Info:    |              Detecting other devices               |
+8155  |Info:    ------------------------------------------------------
+8174  |Info:    [ResourceManager] Calling Post-detection callbacks
+8174  |Info:    ------------------------------------------------------
+8174  |Info:    |                Detection completed                 |
+8174  |Info:    ------------------------------------------------------
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for ENE DRAM @ I2C: /dev/i2c-11, address 0x39
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for ENE DRAM @ I2C: /dev/i2c-11, address 0x3A
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-3, address 0x68
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-1, address 0x68
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-6, address 0x68
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-4, address 0x68
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-2, address 0x68
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-7, address 0x68
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-5, address 0x68
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for ASUS ROG STRIX B550-F GAMING (WI-FI) @ HID: /dev/hidraw6
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for G Pro Wireless Gaming Mouse @ HID: /dev/hidraw8 (Receiver) 
+Wireless Index: 255
+14972 |Info:    [ProfileManager] Profile loading: Succeeded for Ducky One 2 RGB TKL @ HID: /dev/hidraw1
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for ENE DRAM @ I2C: /dev/i2c-11, address 0x39
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for ENE DRAM @ I2C: /dev/i2c-11, address 0x3A
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-3, address 0x68
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-1, address 0x68
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-6, address 0x68
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-4, address 0x68
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-2, address 0x68
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-7, address 0x68
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for MSI Radeon RX 6800 Gaming X Trio @ I2C: /dev/i2c-5, address 0x68
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for ASUS ROG STRIX B550-F GAMING (WI-FI) @ HID: /dev/hidraw6
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for G Pro Wireless Gaming Mouse @ HID: /dev/hidraw8 (Receiver) 
+Wireless Index: 255
+18809 |Info:    [ProfileManager] Profile loading: Succeeded for Ducky One 2 RGB TKL @ HID: /dev/hidraw1
+31976 |Info:    [ProfileManager] Found file: off.orp attempting to validate header
+31976 |Info:    [ProfileManager] Valid v5 profile found for off
+31976 |Info:    [ProfileManager] Found file: temperature.orp attempting to validate header
+31976 |Info:    [ProfileManager] Valid v5 profile found for temperature

@@ -1,0 +1,27 @@
+# settings
+
+(quality 0.92000000000000004)
+(smoothing 0)
+(optimize yes)
+(progressive yes)
+(cmyk no)
+(sub-sampling "sub-sampling-1x1")
+(baseline yes)
+(restart 16)
+(dct "integer")
+(include-exif no)
+(include-iptc no)
+(include-xmp no)
+(include-color-profile no)
+(include-thumbnail no)
+(include-comment no)
+(use-original-quality yes)
+(original-quality 92)
+(original-sub-sampling 2)
+(original-num-quant-tables 0)
+(show-preview no)
+(use-arithmetic-coding no)
+(use-restart no)
+(gimp-comment "Executed in the summer of 1882 during his second trip to the region, this painting was part of an intensely productive campaign: Monet himself declared that he had worked ‘like a maniac’. He covered the cliffs in all directions, from Aval to Varangeville, where he painted several pictures of the fisherman’s house, seen from different angles and in a range of sizes and compositions. Each view conveys a particular aspect of the light and weather. This work anticipates the series paintings that the artist would complete in years to come. The locale allowed the painter to play around with the curving cliffs which stand out against the sea. During this period with Alice Hoschedé at his side, Monet was coping with a difficult situation, because her husband still wanted to pay regular visits to his wife.")
+
+# end of settings

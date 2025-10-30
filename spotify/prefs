@@ -1,0 +1,8 @@
+autologin.username="andreasgidske"
+autologin.saved_credentials="{\"andreasgidske\":[\"andreasgidske\",\"CHs2ux60znK1JDaZhdHpxVoac92zv8ZzdAFsBpeGeNozw+awrhewCNZODDWi4A31mHdMNMteksrLuMkl2fkYxkaCWEOPdYSGovTN7GTiRcAEp1TwqFcS/GqjhTFs85ugds0Pah1uG+TAjk8fedm7sWGNzsrOwVd4wYNMVdOBDO8QohLzgAwNUKbhQpQqNvenzdev4/km10CBCsnN+sFNumY3Y/8zVETiTl75xR1nt6YUfw+zmlpEabE7sPKrismVol3C2J1op+TFPT/DT7zvZA==\"]}"
+autologin.canonical_username="andreasgidske"
+autologin.blob="CHs2ux60znK1JDaZhdHpxVoac92zv8ZzdAFsBpeGeNozw+awrhewCNZODDWi4A31mHdMNMteksrLuMkl2fkYxkaCWEOPdYSGovTN7GTiRcAEp1TwqFcS/GqjhTFs85ugds0Pah1uG+TAjk8fedm7sWGNzsrOwVd4wYNMVdOBDO8QohLzgAwNUKbhQpQqNvenzdev4/km10CBCsnN+sFNumY3Y/8zVETiTl75xR1nt6YUfw+zmlpEabE7sPKrismVol3C2J1op+TFPT/DT7zvZA=="
+es.send-on-startup=true
+core.clock_delta=0
+storage.last-location="/home/andregid/.cache/spotify/Storage"
+app.last-launched-version="1.2.74.477.g3be53afe"

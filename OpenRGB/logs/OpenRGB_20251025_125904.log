@@ -1,0 +1,67 @@
+    OpenRGB v0.9+ (1.0rc2)
+    Commit:  from 
+    Launched: 20251025_125904
+====================================================================================================
+
+0     |Info:    [ProfileManager] Found file: off.orp attempting to validate header
+0     |Info:    [ProfileManager] Valid v5 profile found for off
+61    |Info:    [ResourceManager] Initializing HID interfaces: Success
+61    |Info:    ------------------------------------------------------
+61    |Info:    |               Start device detection               |
+61    |Info:    ------------------------------------------------------
+78    |Info:    ------------------------------------------------------
+78    |Info:    |             Detecting I2C interfaces               |
+78    |Info:    ------------------------------------------------------
+78    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-3 Device 1002:73BF Subsystem: 1462:3961
+78    |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+78    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-10 Device 0000:0000 Subsystem: 0000:0000
+79    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-1 Device 1002:73BF Subsystem: 1462:3961
+79    |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+79    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-8 Device 0000:0000 Subsystem: 0000:0000
+79    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-6 Device 1002:73BF Subsystem: 1462:3961
+79    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-13 Device 1022:790B Subsystem: 1043:87C0
+79    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-4 Device 1002:73BF Subsystem: 1462:3961
+79    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-11 Device 1022:790B Subsystem: 1043:87C0
+79    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-2 Device 1002:73BF Subsystem: 1462:3961
+79    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-0 Device 0000:0000 Subsystem: 0000:0000
+79    |Warning: [i2c_smbus_linux] Failed to read i2c device PCI device ID
+79    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-9 Device 0000:0000 Subsystem: 0000:0000
+79    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-7 Device 1002:73BF Subsystem: 1462:3961
+79    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-5 Device 1002:73BF Subsystem: 1462:3961
+80    |Info:    [ResourceManager] Registering I2C interface: /dev/i2c-12 Device 1022:790B Subsystem: 1043:87C0
+80    |Info:    ------------------------------------------------------
+80    |Info:    |               Detecting I2C devices                |
+80    |Info:    ------------------------------------------------------
+349   |Info:    [ENE DRAM] Registering RGB controller
+524   |Info:    [ENE DRAM] Registering RGB controller
+1530  |Info:    ------------------------------------------------------
+1530  |Info:    |            Detecting I2C DIMM modules              |
+1530  |Info:    ------------------------------------------------------
+2389  |Info:    [ResourceManager] Detected occupied slot 3, bus 7, type DDR4
+3708  |Info:    [ResourceManager] Detected occupied slot 4, bus 7, type DDR4
+4821  |Info:    ------------------------------------------------------
+4821  |Info:    |               Detecting I2C PCI devices            |
+4821  |Info:    ------------------------------------------------------
+5111  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5253  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5255  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5543  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5678  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5687  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5975  |Info:    [MSI Radeon RX 6800 Gaming X Trio] Registering RGB controller
+5976  |Info:    ------------------------------------------------------
+5976  |Info:    |               Detecting HID devices                |
+5976  |Info:    ------------------------------------------------------
+7278  |Info:    [G Pro Wireless Gaming Mouse] Registering RGB controller
+7355  |Info:    [ASUS ROG STRIX B550-F GAMING (WI-FI)] Registering RGB controller
+7410  |Info:    [Ducky One 2 RGB TKL] Registering RGB controller
+7410  |Info:    ------------------------------------------------------
+7410  |Info:    |            Detecting libusb HID devices            |
+7410  |Info:    ------------------------------------------------------
+7535  |Info:    ------------------------------------------------------
+7535  |Info:    |              Detecting other devices               |
+7535  |Info:    ------------------------------------------------------
+7561  |Info:    [ResourceManager] Calling Post-detection callbacks
+7561  |Info:    ------------------------------------------------------
+7561  |Info:    |                Detection completed                 |
+7561  |Info:    ------------------------------------------------------
